@@ -2,27 +2,27 @@
 class Tembo < Formula
   desc "Command-line interface for Tembo"
   homepage "https://www.tembo.io"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      url "https://cli.tembo.sh/releases/v0.2.0/tembo-aarch64-apple-darwin.tar.gz"
-      sha256 "2659b0b4097991dab391663bf55c9680f6c8f88c1f20bc4b2653bce5ce719cae"
+      url "https://cli.tembo.sh/releases/v0.3.0/tembo-aarch64-apple-darwin.tar.gz"
+      sha256 "47d8257ed0f6e806a9d02c5f1b972fb3f942c0dd7499a8429804c6e485dd4fd7"
     end
     on_intel do
-      url "https://cli.tembo.sh/releases/v0.2.0/tembo-x86_64-apple-darwin.tar.gz"
-      sha256 "bd79d58559d665faeeea1ef73e751393187d719153d6562b4f4c94d5d9c6d7ff"
+      url "https://cli.tembo.sh/releases/v0.3.0/tembo-x86_64-apple-darwin.tar.gz"
+      sha256 "66084e79e61e70e1b5f9d006b32552bb6033803ad62f079dd6bde5d07afa0452"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://cli.tembo.sh/releases/v0.2.0/tembo-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "95164b13b9c7fd685a8ba0f0aae2741d788b9313f693698c97f383344408a13f"
+      url "https://cli.tembo.sh/releases/v0.3.0/tembo-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f9c83a4226a3e02e4d1b866b9ba3e2ed6509c36ccc8bea073ae38675aef1286a"
     end
     on_intel do
-      url "https://cli.tembo.sh/releases/v0.2.0/tembo-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a99dfe4f0d55d388a8c90f50afe77c49a04545fafb88f835f9c8372c4fd468a2"
+      url "https://cli.tembo.sh/releases/v0.3.0/tembo-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f9d67dc5c17c28d1d5abaffbfc0e77cd31630bda43634422c81b0f7d6b3c52bc"
     end
   end
 
